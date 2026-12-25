@@ -147,3 +147,7 @@ The final Voronoi mosaic maintains structural consistency regardless of the samp
 
 * **Sampling:** Significantly faster due to lower point density.
 * **Rendering:** Uses the Jump Flooding Algorithm (JFA). While JFA is fast for a single PNG, generating high-frame-rate GIFs involves running the pass for every snapshot, which scales with the `--frames` parameter.
+
+## License
+
+The code is under the MIT license. The demo photo and the images made from it are not covered.
